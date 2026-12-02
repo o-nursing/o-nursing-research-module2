@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>O.Nursing — Research Module 2: Classification of Research — Question Bank</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#1B3A5C; --navy-d:#122A44; --sky:#5B8DB8; --sky-l:#EAF2F8; --sky-m:#E3EDF5;
+  --cream:#F2F7FB; --ink:#22303C; --mut:#5a6b7c;
+  --green:#2e7d4f; --green-bg:#e6f4ec; --red:#b3261e; --red-bg:#fdecea; --gold:#C9A227;
+}
+*{box-sizing:border-box; margin:0; padding:0;}
+body{font-family:'Tajawal',sans-serif; background:var(--cream); color:var(--ink); min-height:100vh;}
+.wrap{max-width:760px; margin:0 auto; padding:0 18px 40px; width:100%;}
+header{padding:20px 0 8px; text-align:center;}
+.brand{font-family:'Great Vibes',cursive; font-size:34px; color:var(--navy); line-height:1;}
+.brand .dot{color:var(--sky);}
+.brand .star{color:var(--sky); font-size:20px; vertical-align:middle;}
+.sub{font-size:13px; color:var(--mut); margin-top:4px;}
+.rule{height:2px; background:linear-gradient(90deg,transparent,var(--sky),transparent); margin:12px auto 0; max-width:420px;}
+.card{background:#fff; border:1px solid #cfdde9; border-radius:16px; padding:20px; margin-top:16px; box-shadow:0 2px 10px rgba(27,58,92,.06);}
+h1{font-size:21px; color:var(--navy); line-height:1.5;}
+h1 .en{font-size:15px; color:var(--mut); display:block; font-weight:500;}
+h2{font-size:18px; color:var(--navy); line-height:1.5;}
+.meta{display:flex; gap:8px; flex-wrap:wrap; margin-top:12px;}
+.pill{background:var(--sky-l); color:var(--navy-d); border:1px solid var(--sky); border-radius:20px; padding:4px 12px; font-size:13px; font-weight:700;}
+.pill.soft{background:var(--cream); border-color:#cfdde9;}
+.levels{display:flex; gap:8px; flex-wrap:wrap; margin-top:14px;}
+.lvl{border:1.5px solid var(--sky); background:#fff; color:var(--navy); border-radius:20px; padding:7px 16px; font-size:14px; font-weight:700; cursor:pointer; font-family:inherit;}
+.lvl.on{background:var(--navy); color:#fff; border-color:var(--navy);}
+.btn{display:block; width:100%; background:var(--navy); color:#fff; border:none; border-radius:12px; padding:14px; font-size:17px; font-weight:800; cursor:pointer; font-family:inherit; margin-top:16px;}
+.btn:hover{background:var(--navy-d);}
+.btn.ghost{background:#fff; color:var(--navy); border:1.5px solid var(--navy); margin-top:10px;}
+.btn:disabled{opacity:.5; cursor:default;}
+.small{font-size:13px; color:var(--mut); text-align:center; margin-top:10px; line-height:1.7;}
+.reg{margin-top:14px;}
+.reg label{display:block; font-size:14px; font-weight:700; color:var(--navy); margin:10px 0 4px;}
+.reg input[type=text]{width:100%; border:1.5px solid #cfdde9; border-radius:12px; padding:12px 14px; font-family:inherit; font-size:15px;}
+.reg input[type=text]:focus{outline:2px solid var(--sky);}
+.reg .err{color:var(--red); font-size:13.5px; font-weight:700; margin-top:8px; min-height:18px;}
+.mode-row{display:flex; gap:8px; margin-top:6px;}
+.mode-btn{flex:1; border:1.5px solid var(--sky); background:#fff; color:var(--navy); border-radius:12px; padding:10px; font-size:15px; font-weight:700; cursor:pointer; font-family:inherit;}
+.mode-btn.on{background:var(--navy); color:#fff; border-color:var(--navy);}
+.dur-row{display:flex; align-items:center; gap:12px; margin-top:8px;}
+.dur-row input[type=range]{flex:1; accent-color:var(--navy);}
+.dur-val{font-weight:800; color:var(--navy); white-space:nowrap; min-width:64px; text-align:center;}
+.dur-custom{width:90px; border:1.5px solid #cfdde9; border-radius:10px; padding:8px; font-family:inherit; font-size:14px;}
+.prog{height:8px; background:#e8eef4; border-radius:8px; overflow:hidden; margin-top:16px;}
+.prog i{display:block; height:100%; background:linear-gradient(90deg,var(--sky),var(--navy)); width:0%; transition:width .3s;}
+.qtop{display:flex; justify-content:space-between; align-items:center; margin-top:14px; font-size:13px; color:var(--mut); font-weight:700; gap:8px; flex-wrap:wrap;}
+.badge{font-size:12px; font-weight:800; border-radius:12px; padding:3px 10px;}
+.badge.easy{background:#e6f4ec; color:var(--green);}
+.badge.med{background:#fdf3d7; color:#8a6d00;}
+.badge.hard{background:#fdecea; color:var(--red);}
+.timer{font-size:14px; font-weight:800; color:var(--navy);}
+.timer.low{color:var(--red);}
+.q{font-size:18px; font-weight:700; line-height:1.8; margin-top:12px; direction:ltr; text-align:left;}
+.opts{margin-top:14px; display:flex; flex-direction:column; gap:10px;}
+.opt{border:1.5px solid #cfdde9; background:#fff; border-radius:12px; padding:12px 14px; font-size:16px; cursor:pointer; text-align:left; direction:ltr; font-family:inherit; line-height:1.5;}
+.opt:hover{border-color:var(--sky);}
+.opt.correct{border-color:var(--green); background:var(--green-bg);}
+.opt.wrong{border-color:var(--red); background:var(--red-bg);}
+.opt:disabled{cursor:default;}
+.tf{display:flex; gap:10px; margin-top:14px;}
+.tf .opt{flex:1; text-align:center; font-weight:800; font-size:17px;}
+.hintbtn{background:var(--sky-l); color:var(--navy-d); border:1px solid var(--sky); border-radius:10px; padding:8px 14px; font-size:14px; font-weight:700; cursor:pointer; font-family:inherit; margin-top:14px;}
+.hint{display:none; background:#fffbe6; border:1px dashed var(--gold); border-radius:10px; padding:10px 14px; margin-top:10px; font-size:14px; line-height:1.8;}
+.hint.show{display:block;}
+.explain{display:none; border-radius:10px; padding:12px 14px; margin-top:12px; font-size:14.5px; line-height:1.9;}
+.explain.show{display:block;}
+.explain.ok{background:var(--green-bg); border:1px solid var(--green);}
+.explain.no{background:var(--red-bg); border:1px solid var(--red);}
+.explain b{color:var(--navy);}
+.score-ring{width:150px; height:150px; margin:10px auto; position:relative;}
+.score-ring svg{transform:rotate(-90deg);}
+.score-ring .pct{position:absolute; inset:0; display:flex; align-items:center; justify-content:center; font-size:34px; font-weight:800; color:var(--navy);}
+.res-line{text-align:center; font-size:16px; line-height:2;}
+.res-line b{color:var(--navy);}
+table.res{width:100%; border-collapse:collapse; margin-top:12px; font-size:14px;}
+table.res td, table.res th{border:1px solid #cfdde9; padding:8px; text-align:center;}
+table.res th{background:var(--navy); color:#fff;}
+.hidden{display:none !important;}
+footer{text-align:center; font-size:12px; color:var(--mut); margin-top:26px; line-height:1.8;}
+/* flashcards + special cards */
+.flash{border:1.5px solid #cfdde9; border-radius:12px; padding:14px; margin-top:12px; background:#fff;}
+.flash .fq{font-size:16px; font-weight:700; line-height:1.7;}
+.flash .frev{display:none; margin-top:10px; background:var(--sky-l); border:1px solid var(--sky); border-radius:10px; padding:10px 14px; font-size:14.5px; line-height:1.8;}
+.flash .frev.show{display:block;}
+.flash .fbtn{background:var(--sky-l); color:var(--navy-d); border:1px solid var(--sky); border-radius:10px; padding:8px 14px; font-size:14px; font-weight:700; cursor:pointer; font-family:inherit; margin-top:10px;}
+.us-tag{display:inline-block; background:var(--navy); color:#fff; font-size:12px; font-weight:800; border-radius:10px; padding:2px 9px; margin-bottom:6px;}
+.note{font-size:13px; color:var(--mut); line-height:1.8; margin-top:10px;}
+/* O.Nursing — QR-only: no copying, no printing */
+body{ -webkit-user-select:none; -moz-user-select:none; -ms-user-select:none; user-select:none; }
+input, textarea{ -webkit-user-select:text; -moz-user-select:text; -ms-user-select:text; user-select:text; }
+#print-note{ display:none; }
+@media print{ body *{ display:none !important; } #print-note{ display:block !important; text-align:center; font-size:16px; font-weight:700; color:#1b3a5c; margin-top:40%; } }
+
+/* ---- HOME: two-column layout with sticky registration side panel (2026-12-02) ---- */
+#home.home-layout{display:flex; gap:18px; align-items:flex-start;}
+#home .home-main{flex:1; min-width:0;}
+#tq-side{flex:0 0 264px; position:sticky; top:16px; background:var(--sky-l); border:1.5px solid var(--sky); border-radius:12px; padding:16px;}
+#tq-side .reg{margin-top:0;}
+#tq-side #btn-start{width:100%;}
+#tq-side.hidden{display:none;}
+@media (max-width:860px){
+  #home.home-layout{flex-direction:column;}
+  #tq-side{position:static; flex:none; width:100%; order:-1; padding:12px 14px;}
+}
+
+/* ---- GOOGLE FORMS ROUNDS (2026-12-02) ---- */
+.rounds{display:flex; flex-direction:column; gap:12px; margin-top:12px;}
+.round{display:block; border:1.5px solid var(--sky); border-radius:12px; padding:14px; background:var(--sky-l); text-decoration:none; color:var(--ink);}
+.round:hover{border-color:var(--navy);}
+.round-tag{display:inline-block; background:var(--navy); color:#fff; font-size:12px; font-weight:800; border-radius:10px; padding:2px 9px; margin-bottom:6px;}
+.round-title{display:block; font-size:16px; font-weight:700; line-height:1.6; color:var(--navy);}
+.round-meta{display:block; font-size:13px; color:var(--mut); margin-top:4px;}
+.am-opts{margin:10px 0 0 22px; font-weight:500; line-height:1.7;}
+.am-opts li{margin-top:4px;}
+#rounds-filter{margin-top:12px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><span class="star">✦</span> O<span class="dot">.</span>Nursing <span class="star">✦</span></div>
+    <div class="sub">Research — Module 2: Classification of Research • Special Notes question bank</div>
+    <div class="rule"></div>
+  </header>
+
+  <!-- HOME -->
+  <div id="home" class="card home-layout">
+    <div class="home-main">
+    <h1>Module 2: Classification of Research<span class="en">Research — Classification of the research, Qualitative Research, Quantitative Research, Comparing qualitative versus quantitative research, Exercise</span></h1>
+    <div class="meta">
+      <span class="pill">19 questions</span>
+      <span class="pill">42 Google Forms Rounds</span>
+      <span class="pill soft">Multiple choice + True / False</span>
+      <span class="pill soft">Graded: easy → medium → hard</span>
+    </div>
+    <p style="margin-top:12px; font-size:14.5px; line-height:1.9;">Scored questions from the notes above: the classification of research, qualitative research (features, methods, problems), quantitative research (definition, methods, advantages, disadvantages), the comparison table, and the internet research exercise — with a <b>hint</b> for each question and an explanation after answering.</p>
+    <div class="levels" id="levels">
+      <button class="lvl on" data-lvl="all">All (19)</button>
+      <button class="lvl" data-lvl="easy">Easy (7)</button>
+      <button class="lvl" data-lvl="med">Medium (7)</button>
+      <button class="lvl" data-lvl="hard">Hard (5)</button>
+    </div>
+    <button class="btn ghost hidden" id="btn-resume">Continue where you stopped</button>
+    <div class="small" id="home-stats"></div>
+    <p class="note">Server timer &amp; response Sheet: not connected yet — your attempt is saved on this device only until the Module 2 Sheet is created.</p>
+    </div>
+    <aside id="tq-side">
+    <div class="reg">
+      <label for="reg-name">Name (required)</label>
+      <input type="text" id="reg-name" placeholder="Your full name" autocomplete="name">
+      <label for="reg-num">Course number (required)</label>
+      <input type="text" id="reg-num" placeholder="Your course number" inputmode="numeric">
+      <label>Mode</label>
+      <div class="mode-row">
+        <button type="button" class="mode-btn on" id="mode-timed" data-mode="timed">Timed</button>
+        <button type="button" class="mode-btn" id="mode-untimed" data-mode="untimed">Untimed</button>
+      </div>
+      <div id="dur-block">
+        <label for="dur-slider">Duration</label>
+        <div class="dur-row">
+          <input type="range" id="dur-slider" min="30" max="180" step="30" value="30">
+          <span class="dur-val" id="dur-val">30 min</span>
+        </div>
+        <label for="dur-custom">Or custom minutes</label>
+        <input type="number" class="dur-custom" id="dur-custom" min="5" max="300" placeholder="e.g. 45">
+      </div>
+      <div class="err" id="reg-err"></div>
+    </div>
+    <button class="btn" id="btn-start">Start the questions →</button>
+    </aside>
+  </div>
+
+  <!-- QUIZ -->
+  <div id="quiz" class="card hidden">
+    <div class="prog"><i id="prog-fill"></i></div>
+    <div class="qtop"><span id="q-count"></span><span id="q-badge"></span><span id="q-score"></span><span class="timer" id="q-timer"></span></div>
+    <div class="q" id="q-stem"></div>
+    <div id="q-body"></div>
+    <button class="hintbtn" id="btn-hint">💡 Hint</button>
+    <div class="hint" id="q-hint"></div>
+    <div class="explain" id="q-explain"></div>
+    <button class="btn hidden" id="btn-next">Next question →</button>
+    <button class="btn hidden" id="btn-finish">Show result</button>
+  </div>
+
+  <!-- RESULTS -->
+  <div id="results" class="card hidden" style="text-align:center;">
+    <h1>Result</h1>
+    <div class="score-ring">
+      <svg width="150" height="150" viewBox="0 0 150 150">
+        <circle cx="75" cy="75" r="65" fill="none" stroke="#e8eef4" stroke-width="10"/>
+        <circle id="ring-fg" cx="75" cy="75" r="65" fill="none" stroke="#1B3A5C" stroke-width="10" stroke-linecap="round" stroke-dasharray="408" stroke-dashoffset="408"/>
+      </svg>
+      <div class="pct" id="res-pct">0%</div>
+    </div>
+    <div class="res-line" id="res-line"></div>
+    <div class="small" id="res-meta"></div>
+    <table class="res" id="res-table"></table>
+    <button class="btn" id="btn-retry">Retry the questions</button>
+    <button class="btn ghost" id="btn-home">Back to Module 2</button>
+  </div>
+
+  <!-- ESSAY FLASHCARDS (question only — no model answers) -->
+  <div class="card" id="essay-sec">
+    <h2>Written questions — flashcards</h2>
+    <p class="note">Answer each question to yourself, then reveal where to check it in the notes. No model answers are printed here — check your answer against the notes above.</p>
+    <div class="flash"><div class="fq">Q20 — Enumerate the main features of qualitative research.</div><button class="fbtn">Where to check</button><div class="frev">Notes §2 — Qualitative Research: the three main features (origin, deep understanding, flexibility).</div></div>
+    <div class="flash"><div class="fq">Q21 — Enumerate the types of qualitative research methods given in the text, and the extra methods shown in the book's figure.</div><button class="fbtn">Where to check</button><div class="frev">Notes §2 + Figure 2 — the text list (focus groups, individual interviews, observations) and the figure's six methods.</div></div>
+    <div class="flash"><div class="fq">Q22 — Enumerate the problems with qualitative studies.</div><button class="fbtn">Where to check</button><div class="frev">Notes §2 — Problems with qualitative studies: the four problems.</div></div>
+    <div class="flash"><div class="fq">Q23 — Enumerate the advantages and disadvantages of quantitative research.</div><button class="fbtn">Where to check</button><div class="frev">Notes §3 — the five advantages and the three disadvantages of quantitative research.</div></div>
+    <div class="flash"><div class="fq">Q24 — Compare qualitative and quantitative research using the comparison table (common purpose, method/approach, data analysis, researcher independence, samples, examples).</div><button class="fbtn">Where to check</button><div class="frev">Notes §4 — the comparison table, all six rows.</div></div>
+    <div class="flash"><div class="fq">Q25 — In the internet research exercise, state whether each of Q1, Q2 and Q3 is quantitative or qualitative, and identify the method or tool for each.</div><button class="fbtn">Where to check</button><div class="frev">Notes §5 — Exercise: Q1 quantitative (google analytics + survey); Q2 &amp; Q3 qualitative (observation and focus group).</div></div>
+  </div>
+
+  <!-- SPECIAL O.NURSING QUESTIONS -->
+  <div class="card" id="special-sec">
+    <h2>Special O.Nursing Questions</h2>
+    <p class="note">Extra questions on the same notes — tap to reveal the answer.</p>
+    <div class="flash"><span class="us-tag">US-1</span><div class="fq">Classification of research: the two broad approaches are… and they may be…</div><button class="fbtn">Show answer</button><div class="frev"><b>Qualitative research and Quantitative research — and they may be combined.</b> (Notes §1.)</div></div>
+    <div class="flash"><span class="us-tag">US-2</span><div class="fq">Qualitative research is more flexible in that it can adjust to the setting. What else can be adjusted as the research progresses?</div><button class="fbtn">Show answer</button><div class="frev"><b>Concepts, data collection tools, and data collection methods</b> can be adjusted as the research progresses. (Notes §2.)</div></div>
+    <div class="flash"><span class="us-tag">US-3</span><div class="fq">In quantitative research, the data obtained is analyzed using which tools?</div><button class="fbtn">Show answer</button><div class="frev"><b>Different mathematical, statistical and computational tools.</b> (Notes §3.)</div></div>
+    <div class="flash"><span class="us-tag">US-4</span><div class="fq">Advantage 2 of quantitative research: the data is collected and presented in…</div><button class="fbtn">Show answer</button><div class="frev"><b>The numbers.</b> (Notes §3, advantage 2.)</div></div>
+    <div class="flash"><span class="us-tag">US-5</span><div class="fq">Advantage 4 of quantitative research: it involves the statistics, so it is…</div><button class="fbtn">Show answer</button><div class="frev"><b>Extremely accurate.</b> (Notes §3, advantage 4.)</div></div>
+    <div class="flash"><span class="us-tag">US-6</span><div class="fq">Advantage 5 of quantitative research: the data collected is quite straightforward, thus…</div><button class="fbtn">Show answer</button><div class="frev"><b>Less time-consuming.</b> (Notes §3, advantage 5.)</div></div>
+    <div class="flash"><span class="us-tag">US-7</span><div class="fq">Disadvantage 2 of quantitative research: it requires extensive statistical analysis that becomes difficult to perform, especially if the person conducting the research is from…</div><button class="fbtn">Show answer</button><div class="frev"><b>The non-statistical background.</b> (Notes §3, disadvantage 2.)</div></div>
+    <div class="flash"><span class="us-tag">US-8</span><div class="fq">In the comparison table, data analysis: qualitative is… while quantitative is…</div><button class="fbtn">Show answer</button><div class="frev"><b>Qualitative: Non-statistical. Quantitative: Statistical data usually in form of tables or charts.</b> (Notes §4.)</div></div>
+    <div class="flash"><span class="us-tag">US-9</span><div class="fq">In the comparison table, samples: qualitative is… while quantitative is…</div><button class="fbtn">Show answer</button><div class="frev"><b>Qualitative: Small number of non-representative cases. Quantitative: Large number of cases representing population of interest.</b> (Notes §4.)</div></div>
+    <div class="flash"><span class="us-tag">US-10</span><div class="fq">In the comparison table, examples: qualitative includes… while quantitative includes…</div><button class="fbtn">Show answer</button><div class="frev"><b>Qualitative: Focus group, individual depth interview, group discussion, observations. Quantitative: Survey, experimental, comparative, correlation.</b> (Notes §4.)</div></div>
+  </div>
+
+  <!-- GOOGLE FORMS ROUNDS — FLASHCARDS (Phase 10, 2026-12-02) -->
+  <div class="card" id="rounds-flash-sec">
+    <h2>Google Forms Rounds — flashcards</h2>
+    <p class="note">The earlier chapter Form’s 42 questions as flashcards — tap to reveal the correct answer and the Form’s own explanation. The Form itself is still linked below in “Google Forms Rounds”.</p>
+    <div class="levels" id="rounds-filter">
+      <button class="lvl on" data-group="all">All (42)</button>
+      <button class="lvl" data-group="0">بحث 2 - Classification of Research (42)</button>
+    </div>
+    <p class="note" id="rounds-count">Showing 42 of 42 cards</p>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R1 — A starting point in understanding collection of information for research, according to the file, is that there are broadly two approaches:<ol class="am-opts" type="a"><li>Qualitative research and quantitative research, and it may be combined quantitative and qualitative research</li><li>Only qualitative research</li><li>Only quantitative research</li><li>Neither qualitative nor quantitative</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Qualitative research and quantitative research, and it may be combined quantitative and qualitative research</b><p>Explanation from the book: The file states broadly two approaches: qualitative and quantitative, and it may be combined.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R2 — Qualitative research methods originated, according to the file, in:<ol class="am-opts" type="a"><li>The social and behavioral sciences: sociology, anthropology and psychology</li><li>Only physics</li><li>Only chemistry</li><li>Only mathematics</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: The social and behavioral sciences: sociology, anthropology and psychology</b><p>Explanation from the book: The file states qualitative methods originated in social and behavioral sciences: sociology, anthropology, psychology.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R3 — Qualitative research is aimed at, according to the file:<ol class="am-opts" type="a"><li>Gaining a deep understanding of a specific organization or event, rather than surface description of a large sample of a population</li><li>Surface description of a large sample only</li><li>Only gaining a deep understanding of a large population</li><li>Only describing a large sample superficially</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Gaining a deep understanding of a specific organization or event, rather than surface description of a large sample of a population</b><p>Explanation from the book: The file states qualitative research aims at deep understanding of specific organization or event, rather than surface description of large sample.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R4 — Qualitative research is more flexible in that, according to the file:<ol class="am-opts" type="a"><li>It can adjust to the setting; concepts, data collection tools, and data collection methods can be adjusted as research progresses</li><li>It cannot adjust to the setting at all</li><li>Only concepts can be adjusted, with no tools or methods</li><li>Only tools can be adjusted, with no concepts</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: It can adjust to the setting; concepts, data collection tools, and data collection methods can be adjusted as research progresses</b><p>Explanation from the book: The file states qualitative research is more flexible, can adjust to setting, concepts, tools and methods adjusted as research progresses.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R5 — Common qualitative methods mentioned in the file include:<ol class="am-opts" type="a"><li>Focus groups (group discussions), individual interviews and observations</li><li>Only surveys</li><li>Only experiments</li><li>Only correlation</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Focus groups (group discussions), individual interviews and observations</b><p>Explanation from the book: The file lists common qualitative methods: focus groups, individual interviews, observations.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R6 — Problems with qualitative studies mentioned in the file include:<ol class="am-opts" type="a"><li>Generates large amount of data difficult to be analyzed, achieved results have general approximate characters, more difficult to code data, and not applicable to widely dispersed social setting</li><li>Generates small amount of data easy to analyze</li><li>Results are always exact, never approximate</li><li>Data is always easy to code</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Generates large amount of data difficult to be analyzed, achieved results have general approximate characters, more difficult to code data, and not applicable to widely dispersed social setting</b><p>Explanation from the book: The file lists qualitative problems: large data difficult to analyze, approximate results, difficult to code, not applicable to widely dispersed social setting.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R7 — Quantitative research, according to the file, refers to:<ol class="am-opts" type="a"><li>The systematic investigational study, where the researcher collects data from different respondents based on numerical figures, then data is analyzed for obtaining results using different mathematical, statistical and computational tools</li><li>Only a study based on opinions, with no numbers</li><li>Only a study with no analysis</li><li>Only a study with no respondents</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: The systematic investigational study, where the researcher collects data from different respondents based on numerical figures, then data is analyzed for obtaining results using different mathematical, statistical and computational tools</b><p>Explanation from the book: The file defines quantitative research as systematic investigational study, data from respondents based on numerical figures, analyzed with mathematical, statistical and computational tools.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R8 — Common quantitative research methods mentioned in the file include:<ol class="am-opts" type="a"><li>Survey research, correlation research, comparative research and experimental research</li><li>Focus groups only</li><li>Individual interviews only</li><li>Observations only</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Survey research, correlation research, comparative research and experimental research</b><p>Explanation from the book: The file lists quantitative methods: survey, correlation, comparative, experimental research.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R9 — Advantages of quantitative research mentioned in the file include:<ol class="am-opts" type="a"><li>It is not based on thinking, data is collected and presented in numbers, based on numbers it removes risk of personal biases, involves statistics so it is extremely accurate, and data is quite straightforward, thus less time-consuming</li><li>It is based on thinking and personal biases</li><li>Data is never presented in numbers</li><li>It is not accurate and very time-consuming</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: It is not based on thinking, data is collected and presented in numbers, based on numbers it removes risk of personal biases, involves statistics so it is extremely accurate, and data is quite straightforward, thus less time-consuming</b><p>Explanation from the book: The file lists quantitative advantages: not based on thinking, data in numbers, removes personal bias risk, statistics extremely accurate, straightforward less time-consuming.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R10 — Quantitative research removes the risk of personal biases because, according to the file:<ol class="am-opts" type="a"><li>It is based on numbers</li><li>It is based on thinking</li><li>It is based on opinions</li><li>It is based on interviews</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: It is based on numbers</b><p>Explanation from the book: The file states quantitative research based on numbers removes risk of personal biases.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R11 — A disadvantage of quantitative research, according to the file, is that survey instruments are:<ol class="am-opts" type="a"><li>Vulnerable to errors like mistakes in measurement or sampling techniques as numerical data is involved; if error occurs, research will not give correct results</li><li>Never vulnerable to errors</li><li>Only vulnerable to sampling, never measurement</li><li>Only vulnerable to measurement, never sampling</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Vulnerable to errors like mistakes in measurement or sampling techniques as numerical data is involved; if error occurs, research will not give correct results</b><p>Explanation from the book: The file states survey instruments vulnerable to errors like measurement or sampling mistakes, if error occurs results will not be correct.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R12 — A disadvantage of quantitative research, according to the file, is that it generally requires:<ol class="am-opts" type="a"><li>Extensive statistical analysis that becomes difficult to perform, especially if the person conducting research is from non-statistical background</li><li>No statistical analysis at all</li><li>Only simple analysis, never extensive</li><li>Only difficult analysis for statisticians</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Extensive statistical analysis that becomes difficult to perform, especially if the person conducting research is from non-statistical background</b><p>Explanation from the book: The file states quantitative method requires extensive statistical analysis difficult to perform, especially for non-statistical background.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R13 — A disadvantage of quantitative research, according to the file, is that a structured questionnaire involves:<ol class="am-opts" type="a"><li>Close-ended questions, respondents have limited options for responses based on selection of question and options as made by researcher, so limited outcomes can only be derived</li><li>Open-ended questions with unlimited options</li><li>No options at all</li><li>Unlimited outcomes always</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Close-ended questions, respondents have limited options for responses based on selection of question and options as made by researcher, so limited outcomes can only be derived</b><p>Explanation from the book: The file states structured questionnaire has close-ended questions, limited response options as made by researcher, limited outcomes derived.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R14 — In comparing qualitative versus quantitative research, the common purpose of qualitative is:<ol class="am-opts" type="a"><li>Discover ideas or understand human behavior</li><li>Test hypothesis or specific research question</li><li>Measure and test</li><li>Statistical data analysis</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Discover ideas or understand human behavior</b><p>Explanation from the book: The file&#x27;s comparison table: qualitative common purpose discover ideas or understand human behavior; quantitative test hypothesis or specific research question.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R15 — In comparing qualitative versus quantitative research, the common purpose of quantitative is:<ol class="am-opts" type="a"><li>Test hypothesis or specific research question</li><li>Discover ideas or understand human behavior</li><li>Observe and interpret only</li><li>Non-statistical analysis only</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Test hypothesis or specific research question</b><p>Explanation from the book: The file&#x27;s comparison table: quantitative common purpose test hypothesis or specific research question.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R16 — In comparing qualitative versus quantitative research, the method approach of qualitative is:<ol class="am-opts" type="a"><li>Observe and interpret</li><li>Measure and test</li><li>Statistical data analysis</li><li>Survey only</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Observe and interpret</b><p>Explanation from the book: The file&#x27;s comparison table: qualitative method approach observe and interpret; quantitative measure and test.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R17 — In comparing qualitative versus quantitative research, the method approach of quantitative is:<ol class="am-opts" type="a"><li>Measure and test</li><li>Observe and interpret</li><li>Non-statistical analysis</li><li>Intimate involvement only</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Measure and test</b><p>Explanation from the book: The file&#x27;s comparison table: quantitative method approach measure and test.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R18 — In comparing qualitative versus quantitative research, data analysis of qualitative is:<ol class="am-opts" type="a"><li>Non-statistical</li><li>Statistical data usually in form of tables or charts</li><li>Only tables</li><li>Only charts</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Non-statistical</b><p>Explanation from the book: The file&#x27;s comparison table: qualitative data analysis non-statistical; quantitative statistical data usually tables or charts.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R19 — In comparing qualitative versus quantitative research, researcher independence in qualitative is:<ol class="am-opts" type="a"><li>Researcher is intimately involved, results are subjective</li><li>Researcher uninvolved observer, results objective</li><li>Researcher never involved</li><li>Results always objective</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Researcher is intimately involved, results are subjective</b><p>Explanation from the book: The file&#x27;s comparison table: qualitative researcher intimately involved, results subjective; quantitative researcher uninvolved observer, results objective.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R20 — In comparing qualitative versus quantitative research, researcher independence in quantitative is:<ol class="am-opts" type="a"><li>Researcher uninvolved observer, results are objective</li><li>Researcher intimately involved, results subjective</li><li>Researcher always involved</li><li>Results always subjective</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Researcher uninvolved observer, results are objective</b><p>Explanation from the book: The file&#x27;s comparison table: quantitative researcher uninvolved observer, results objective.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R21 — In comparing qualitative versus quantitative research, samples in qualitative are:<ol class="am-opts" type="a"><li>Small number of non-representative cases</li><li>Large number of cases representing population of interest</li><li>Only large representative samples</li><li>Only population of interest</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Small number of non-representative cases</b><p>Explanation from the book: The file&#x27;s comparison table: qualitative samples small number non-representative cases; quantitative large number representing population.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R22 — In comparing qualitative versus quantitative research, samples in quantitative are:<ol class="am-opts" type="a"><li>Large number of cases representing population of interest</li><li>Small number of non-representative cases</li><li>Only non-representative cases</li><li>Only small numbers</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Large number of cases representing population of interest</b><p>Explanation from the book: The file&#x27;s comparison table: quantitative samples large number representing population of interest.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R23 — In comparing qualitative versus quantitative research, examples of qualitative include:<ol class="am-opts" type="a"><li>Focus group, individual depth interview, group discussion, observations</li><li>Survey, experimental, comparative, correlation</li><li>Only survey</li><li>Only experimental</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Focus group, individual depth interview, group discussion, observations</b><p>Explanation from the book: The file&#x27;s comparison table examples: qualitative focus group, individual depth interview, group discussion, observations; quantitative survey, experimental, comparative, correlation.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R24 — In comparing qualitative versus quantitative research, examples of quantitative include:<ol class="am-opts" type="a"><li>Survey, experimental, comparative, correlation</li><li>Focus group, individual interview, group discussion, observations</li><li>Only focus group</li><li>Only observations</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Survey, experimental, comparative, correlation</b><p>Explanation from the book: The file&#x27;s comparison table examples: quantitative survey, experimental, comparative, correlation.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R25 — In the internet research exercise, Q1: How many are using the PubMed website? is, according to the file&#x27;s answers:<ol class="am-opts" type="a"><li>Quantitative research; method/tool is google analytics combined with survey for representative users</li><li>Qualitative research; method is observation only</li><li>Quantitative research; method is focus group only</li><li>Qualitative research; method is google analytics only</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Quantitative research; method/tool is google analytics combined with survey for representative users</b><p>Explanation from the book: The file&#x27;s exercise answers: Q1 quantitative, method/tool google analytics combined with survey for representative users.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R26 — In the internet research exercise, Q2: What motivates the target group to visit the website? and Q3: What are colors preferred by the target group? are, according to the file&#x27;s answers:<ol class="am-opts" type="a"><li>Qualitative research; method/tool is observation and focus group</li><li>Quantitative research; method is google analytics only</li><li>Qualitative research; method is survey only</li><li>Quantitative research; method is observation only</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Qualitative research; method/tool is observation and focus group</b><p>Explanation from the book: The file&#x27;s exercise answers: Q2 and Q3 qualitative, method/tool observation and focus group.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R27 — Qualitative research, according to the file, has no one definition, however its main features include:<ol class="am-opts" type="a"><li>Origin in social and behavioral sciences, deep understanding of specific organization or event, and flexibility to adjust to setting</li><li>Only one fixed definition</li><li>Only surface description</li><li>No flexibility at all</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Origin in social and behavioral sciences, deep understanding of specific organization or event, and flexibility to adjust to setting</b><p>Explanation from the book: The file states qualitative research has no one definition, main features include origin, deep understanding, flexibility.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R28 — Quantitative data, according to the file, is collected and presented:<ol class="am-opts" type="a"><li>In numbers</li><li>Only in words</li><li>Only in observations</li><li>Only in interviews</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: In numbers</b><p>Explanation from the book: The file states quantitative data is collected and presented in numbers.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R29 — Quantitative research involves statistics, so according to the file it is:<ol class="am-opts" type="a"><li>Extremely accurate</li><li>Extremely inaccurate</li><li>Never accurate</li><li>Only sometimes accurate</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Extremely accurate</b><p>Explanation from the book: The file states quantitative research involves statistics, so it is extremely accurate.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R30 — Quantitative research data, according to the file, is quite straightforward, thus:<ol class="am-opts" type="a"><li>Less time-consuming</li><li>More time-consuming</li><li>Always time-consuming</li><li>Never straightforward</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: Less time-consuming</b><p>Explanation from the book: The file states quantitative data quite straightforward, thus less time-consuming.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R31 — There are broadly two approaches to research: qualitative and quantitative, and they may be combined.<ol class="am-opts" type="a"><li>True</li><li>False</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: True</b><p>Explanation from the book: True, as stated in the file.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R32 — Qualitative research methods originated in the social and behavioral sciences.<ol class="am-opts" type="a"><li>True</li><li>False</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: True</b><p>Explanation from the book: True, as stated in the file.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R33 — Qualitative research is aimed at gaining a deep understanding of a specific organization or event.<ol class="am-opts" type="a"><li>True</li><li>False</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: True</b><p>Explanation from the book: True, as stated in the file.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R34 — Common qualitative methods include focus groups, individual interviews and observations.<ol class="am-opts" type="a"><li>True</li><li>False</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: True</b><p>Explanation from the book: True, as stated in the file.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R35 — Quantitative research collects data from respondents based on numerical figures and analyzes it with mathematical, statistical and computational tools.<ol class="am-opts" type="a"><li>True</li><li>False</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: True</b><p>Explanation from the book: True, as stated in the file.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R36 — Common quantitative methods include survey, correlation, comparative and experimental research.<ol class="am-opts" type="a"><li>True</li><li>False</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: True</b><p>Explanation from the book: True, as stated in the file.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R37 — Quantitative research, being based on numbers, removes the risk of personal biases.<ol class="am-opts" type="a"><li>True</li><li>False</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: True</b><p>Explanation from the book: True, as stated in the file.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R38 — In the comparison table, qualitative researcher is intimately involved and results are subjective, while quantitative researcher is an uninvolved observer and results are objective.<ol class="am-opts" type="a"><li>True</li><li>False</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: True</b><p>Explanation from the book: True, as stated in the file.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R39 — In the internet exercise, Q1 about how many use PubMed is quantitative, using google analytics combined with survey.<ol class="am-opts" type="a"><li>True</li><li>False</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: True</b><p>Explanation from the book: True, as given in the file&#x27;s answers.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R40 — In the internet exercise, Q2 and Q3 about motivation and preferred colors are qualitative, using observation and focus group.<ol class="am-opts" type="a"><li>True</li><li>False</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: True</b><p>Explanation from the book: True, as given in the file&#x27;s answers.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R41 — Qualitative research is only for surface description of a large sample and cannot adjust to the setting.<ol class="am-opts" type="a"><li>True</li><li>False</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: False</b><p>Explanation from the book: False: the file states qualitative aims at deep understanding of specific organization or event, and is flexible to adjust to setting.</p></div></div>
+    <div class="flash rounds-card" data-group="0"><span class="us-tag">بحث 2 - Classification of Research</span><div class="fq">R42 — Quantitative research is based on thinking and opinions, not on numbers.<ol class="am-opts" type="a"><li>True</li><li>False</li></ol></div><button class="fbtn">Show answer</button><div class="frev"><b>Correct answer: False</b><p>Explanation from the book: False: the file states quantitative research is not based on thinking, data is collected and presented in numbers.</p></div></div>
+  </div>
+  <!-- GOOGLE FORMS ROUNDS -->
+  <div class="card" id="rounds-sec">
+    <h2>Google Forms Rounds</h2>
+    <p class="note">Two Google Forms rounds for this module — the Special Notes round and the earlier chapter round. Each Form opens in a new tab; enter your name and course number in the Form itself.</p>
+    <div class="rounds">
+      <a class="round" href="https://docs.google.com/forms/d/e/1FAIpQLScwu0Lmjd1Gx7WN3uUL5WvwOujpg9rthgps4y6O4zcbw3GGCw/viewform" target="_blank" rel="noopener">
+        <span class="round-tag">Special Notes round</span>
+        <span class="round-title">بحث 2 - Classification of Research (Special Notes)</span>
+        <span class="round-meta">36 questions • Google Form</span>
+      </a>
+      <a class="round" href="https://docs.google.com/forms/d/1iX8WZijhDhIj5mVG6NDq38scY8OCxz7QuL04_KcXrSs/viewform" target="_blank" rel="noopener">
+        <span class="round-tag">Earlier chapter round</span>
+        <span class="round-title">بحث 2 - Classification of Research</span>
+        <span class="round-meta">42 questions • Google Form</span>
+      </a>
+    </div>
+  </div>
+
+  <footer>O.Nursing • Dr: Abdullah Shawky<br>Questions from the lecture content and the exam banks<br><b style="color:#1b3a5c;">Questions are exclusive to O.Nursing — no copying or sharing</b></footer>
+  <div id="print-note">Questions are exclusive to O.Nursing — no copying or sharing</div>
+</div>
+
+<script>
+/* Google Forms Rounds data (Phase 10): the OLD Form’s questions,
+   read-only. One group per Form round; cards follow the Special
+   AM_MCQ pattern (options on front, correct answer + the Form’s own
+   feedback on the back, src = round label). */
+const ROUNDS_DATA = {"module":2,"formId":"1iX8WZijhDhIj5mVG6NDq38scY8OCxz7QuL04_KcXrSs","formTitle":"بحث 2 - Classification of Research","total":42,"groups":[{"label":"بحث 2 - Classification of Research","name":"بحث 2 - Classification of Research — 42 questions","trueCount":42,"cards":[{"id":"r2f-01","q":"A starting point in understanding collection of information for research, according to the file, is that there are broadly two approaches:","options":["Qualitative research and quantitative research, and it may be combined quantitative and qualitative research","Only qualitative research","Only quantitative research","Neither qualitative nor quantitative"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file states broadly two approaches: qualitative and quantitative, and it may be combined.","explainWrong":"Explanation from the book: The file states broadly two approaches: qualitative and quantitative, and it may be combined.","src":"بحث 2 - Classification of Research"},{"id":"r2f-02","q":"Qualitative research methods originated, according to the file, in:","options":["The social and behavioral sciences: sociology, anthropology and psychology","Only physics","Only chemistry","Only mathematics"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file states qualitative methods originated in social and behavioral sciences: sociology, anthropology, psychology.","explainWrong":"Explanation from the book: The file states qualitative methods originated in social and behavioral sciences: sociology, anthropology, psychology.","src":"بحث 2 - Classification of Research"},{"id":"r2f-03","q":"Qualitative research is aimed at, according to the file:","options":["Gaining a deep understanding of a specific organization or event, rather than surface description of a large sample of a population","Surface description of a large sample only","Only gaining a deep understanding of a large population","Only describing a large sample superficially"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file states qualitative research aims at deep understanding of specific organization or event, rather than surface description of large sample.","explainWrong":"Explanation from the book: The file states qualitative research aims at deep understanding of specific organization or event, rather than surface description of large sample.","src":"بحث 2 - Classification of Research"},{"id":"r2f-04","q":"Qualitative research is more flexible in that, according to the file:","options":["It can adjust to the setting; concepts, data collection tools, and data collection methods can be adjusted as research progresses","It cannot adjust to the setting at all","Only concepts can be adjusted, with no tools or methods","Only tools can be adjusted, with no concepts"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file states qualitative research is more flexible, can adjust to setting, concepts, tools and methods adjusted as research progresses.","explainWrong":"Explanation from the book: The file states qualitative research is more flexible, can adjust to setting, concepts, tools and methods adjusted as research progresses.","src":"بحث 2 - Classification of Research"},{"id":"r2f-05","q":"Common qualitative methods mentioned in the file include:","options":["Focus groups (group discussions), individual interviews and observations","Only surveys","Only experiments","Only correlation"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file lists common qualitative methods: focus groups, individual interviews, observations.","explainWrong":"Explanation from the book: The file lists common qualitative methods: focus groups, individual interviews, observations.","src":"بحث 2 - Classification of Research"},{"id":"r2f-06","q":"Problems with qualitative studies mentioned in the file include:","options":["Generates large amount of data difficult to be analyzed, achieved results have general approximate characters, more difficult to code data, and not applicable to widely dispersed social setting","Generates small amount of data easy to analyze","Results are always exact, never approximate","Data is always easy to code"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file lists qualitative problems: large data difficult to analyze, approximate results, difficult to code, not applicable to widely dispersed social setting.","explainWrong":"Explanation from the book: The file lists qualitative problems: large data difficult to analyze, approximate results, difficult to code, not applicable to widely dispersed social setting.","src":"بحث 2 - Classification of Research"},{"id":"r2f-07","q":"Quantitative research, according to the file, refers to:","options":["The systematic investigational study, where the researcher collects data from different respondents based on numerical figures, then data is analyzed for obtaining results using different mathematical, statistical and computational tools","Only a study based on opinions, with no numbers","Only a study with no analysis","Only a study with no respondents"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file defines quantitative research as systematic investigational study, data from respondents based on numerical figures, analyzed with mathematical, statistical and computational tools.","explainWrong":"Explanation from the book: The file defines quantitative research as systematic investigational study, data from respondents based on numerical figures, analyzed with mathematical, statistical and computational tools.","src":"بحث 2 - Classification of Research"},{"id":"r2f-08","q":"Common quantitative research methods mentioned in the file include:","options":["Survey research, correlation research, comparative research and experimental research","Focus groups only","Individual interviews only","Observations only"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file lists quantitative methods: survey, correlation, comparative, experimental research.","explainWrong":"Explanation from the book: The file lists quantitative methods: survey, correlation, comparative, experimental research.","src":"بحث 2 - Classification of Research"},{"id":"r2f-09","q":"Advantages of quantitative research mentioned in the file include:","options":["It is not based on thinking, data is collected and presented in numbers, based on numbers it removes risk of personal biases, involves statistics so it is extremely accurate, and data is quite straightforward, thus less time-consuming","It is based on thinking and personal biases","Data is never presented in numbers","It is not accurate and very time-consuming"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file lists quantitative advantages: not based on thinking, data in numbers, removes personal bias risk, statistics extremely accurate, straightforward less time-consuming.","explainWrong":"Explanation from the book: The file lists quantitative advantages: not based on thinking, data in numbers, removes personal bias risk, statistics extremely accurate, straightforward less time-consuming.","src":"بحث 2 - Classification of Research"},{"id":"r2f-10","q":"Quantitative research removes the risk of personal biases because, according to the file:","options":["It is based on numbers","It is based on thinking","It is based on opinions","It is based on interviews"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file states quantitative research based on numbers removes risk of personal biases.","explainWrong":"Explanation from the book: The file states quantitative research based on numbers removes risk of personal biases.","src":"بحث 2 - Classification of Research"},{"id":"r2f-11","q":"A disadvantage of quantitative research, according to the file, is that survey instruments are:","options":["Vulnerable to errors like mistakes in measurement or sampling techniques as numerical data is involved; if error occurs, research will not give correct results","Never vulnerable to errors","Only vulnerable to sampling, never measurement","Only vulnerable to measurement, never sampling"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file states survey instruments vulnerable to errors like measurement or sampling mistakes, if error occurs results will not be correct.","explainWrong":"Explanation from the book: The file states survey instruments vulnerable to errors like measurement or sampling mistakes, if error occurs results will not be correct.","src":"بحث 2 - Classification of Research"},{"id":"r2f-12","q":"A disadvantage of quantitative research, according to the file, is that it generally requires:","options":["Extensive statistical analysis that becomes difficult to perform, especially if the person conducting research is from non-statistical background","No statistical analysis at all","Only simple analysis, never extensive","Only difficult analysis for statisticians"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file states quantitative method requires extensive statistical analysis difficult to perform, especially for non-statistical background.","explainWrong":"Explanation from the book: The file states quantitative method requires extensive statistical analysis difficult to perform, especially for non-statistical background.","src":"بحث 2 - Classification of Research"},{"id":"r2f-13","q":"A disadvantage of quantitative research, according to the file, is that a structured questionnaire involves:","options":["Close-ended questions, respondents have limited options for responses based on selection of question and options as made by researcher, so limited outcomes can only be derived","Open-ended questions with unlimited options","No options at all","Unlimited outcomes always"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file states structured questionnaire has close-ended questions, limited response options as made by researcher, limited outcomes derived.","explainWrong":"Explanation from the book: The file states structured questionnaire has close-ended questions, limited response options as made by researcher, limited outcomes derived.","src":"بحث 2 - Classification of Research"},{"id":"r2f-14","q":"In comparing qualitative versus quantitative research, the common purpose of qualitative is:","options":["Discover ideas or understand human behavior","Test hypothesis or specific research question","Measure and test","Statistical data analysis"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file's comparison table: qualitative common purpose discover ideas or understand human behavior; quantitative test hypothesis or specific research question.","explainWrong":"Explanation from the book: The file's comparison table: qualitative common purpose discover ideas or understand human behavior; quantitative test hypothesis or specific research question.","src":"بحث 2 - Classification of Research"},{"id":"r2f-15","q":"In comparing qualitative versus quantitative research, the common purpose of quantitative is:","options":["Test hypothesis or specific research question","Discover ideas or understand human behavior","Observe and interpret only","Non-statistical analysis only"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file's comparison table: quantitative common purpose test hypothesis or specific research question.","explainWrong":"Explanation from the book: The file's comparison table: quantitative common purpose test hypothesis or specific research question.","src":"بحث 2 - Classification of Research"},{"id":"r2f-16","q":"In comparing qualitative versus quantitative research, the method approach of qualitative is:","options":["Observe and interpret","Measure and test","Statistical data analysis","Survey only"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file's comparison table: qualitative method approach observe and interpret; quantitative measure and test.","explainWrong":"Explanation from the book: The file's comparison table: qualitative method approach observe and interpret; quantitative measure and test.","src":"بحث 2 - Classification of Research"},{"id":"r2f-17","q":"In comparing qualitative versus quantitative research, the method approach of quantitative is:","options":["Measure and test","Observe and interpret","Non-statistical analysis","Intimate involvement only"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file's comparison table: quantitative method approach measure and test.","explainWrong":"Explanation from the book: The file's comparison table: quantitative method approach measure and test.","src":"بحث 2 - Classification of Research"},{"id":"r2f-18","q":"In comparing qualitative versus quantitative research, data analysis of qualitative is:","options":["Non-statistical","Statistical data usually in form of tables or charts","Only tables","Only charts"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file's comparison table: qualitative data analysis non-statistical; quantitative statistical data usually tables or charts.","explainWrong":"Explanation from the book: The file's comparison table: qualitative data analysis non-statistical; quantitative statistical data usually tables or charts.","src":"بحث 2 - Classification of Research"},{"id":"r2f-19","q":"In comparing qualitative versus quantitative research, researcher independence in qualitative is:","options":["Researcher is intimately involved, results are subjective","Researcher uninvolved observer, results objective","Researcher never involved","Results always objective"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file's comparison table: qualitative researcher intimately involved, results subjective; quantitative researcher uninvolved observer, results objective.","explainWrong":"Explanation from the book: The file's comparison table: qualitative researcher intimately involved, results subjective; quantitative researcher uninvolved observer, results objective.","src":"بحث 2 - Classification of Research"},{"id":"r2f-20","q":"In comparing qualitative versus quantitative research, researcher independence in quantitative is:","options":["Researcher uninvolved observer, results are objective","Researcher intimately involved, results subjective","Researcher always involved","Results always subjective"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file's comparison table: quantitative researcher uninvolved observer, results objective.","explainWrong":"Explanation from the book: The file's comparison table: quantitative researcher uninvolved observer, results objective.","src":"بحث 2 - Classification of Research"},{"id":"r2f-21","q":"In comparing qualitative versus quantitative research, samples in qualitative are:","options":["Small number of non-representative cases","Large number of cases representing population of interest","Only large representative samples","Only population of interest"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file's comparison table: qualitative samples small number non-representative cases; quantitative large number representing population.","explainWrong":"Explanation from the book: The file's comparison table: qualitative samples small number non-representative cases; quantitative large number representing population.","src":"بحث 2 - Classification of Research"},{"id":"r2f-22","q":"In comparing qualitative versus quantitative research, samples in quantitative are:","options":["Large number of cases representing population of interest","Small number of non-representative cases","Only non-representative cases","Only small numbers"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file's comparison table: quantitative samples large number representing population of interest.","explainWrong":"Explanation from the book: The file's comparison table: quantitative samples large number representing population of interest.","src":"بحث 2 - Classification of Research"},{"id":"r2f-23","q":"In comparing qualitative versus quantitative research, examples of qualitative include:","options":["Focus group, individual depth interview, group discussion, observations","Survey, experimental, comparative, correlation","Only survey","Only experimental"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file's comparison table examples: qualitative focus group, individual depth interview, group discussion, observations; quantitative survey, experimental, comparative, correlation.","explainWrong":"Explanation from the book: The file's comparison table examples: qualitative focus group, individual depth interview, group discussion, observations; quantitative survey, experimental, comparative, correlation.","src":"بحث 2 - Classification of Research"},{"id":"r2f-24","q":"In comparing qualitative versus quantitative research, examples of quantitative include:","options":["Survey, experimental, comparative, correlation","Focus group, individual interview, group discussion, observations","Only focus group","Only observations"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file's comparison table examples: quantitative survey, experimental, comparative, correlation.","explainWrong":"Explanation from the book: The file's comparison table examples: quantitative survey, experimental, comparative, correlation.","src":"بحث 2 - Classification of Research"},{"id":"r2f-25","q":"In the internet research exercise, Q1: How many are using the PubMed website? is, according to the file's answers:","options":["Quantitative research; method/tool is google analytics combined with survey for representative users","Qualitative research; method is observation only","Quantitative research; method is focus group only","Qualitative research; method is google analytics only"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file's exercise answers: Q1 quantitative, method/tool google analytics combined with survey for representative users.","explainWrong":"Explanation from the book: The file's exercise answers: Q1 quantitative, method/tool google analytics combined with survey for representative users.","src":"بحث 2 - Classification of Research"},{"id":"r2f-26","q":"In the internet research exercise, Q2: What motivates the target group to visit the website? and Q3: What are colors preferred by the target group? are, according to the file's answers:","options":["Qualitative research; method/tool is observation and focus group","Quantitative research; method is google analytics only","Qualitative research; method is survey only","Quantitative research; method is observation only"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file's exercise answers: Q2 and Q3 qualitative, method/tool observation and focus group.","explainWrong":"Explanation from the book: The file's exercise answers: Q2 and Q3 qualitative, method/tool observation and focus group.","src":"بحث 2 - Classification of Research"},{"id":"r2f-27","q":"Qualitative research, according to the file, has no one definition, however its main features include:","options":["Origin in social and behavioral sciences, deep understanding of specific organization or event, and flexibility to adjust to setting","Only one fixed definition","Only surface description","No flexibility at all"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file states qualitative research has no one definition, main features include origin, deep understanding, flexibility.","explainWrong":"Explanation from the book: The file states qualitative research has no one definition, main features include origin, deep understanding, flexibility.","src":"بحث 2 - Classification of Research"},{"id":"r2f-28","q":"Quantitative data, according to the file, is collected and presented:","options":["In numbers","Only in words","Only in observations","Only in interviews"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file states quantitative data is collected and presented in numbers.","explainWrong":"Explanation from the book: The file states quantitative data is collected and presented in numbers.","src":"بحث 2 - Classification of Research"},{"id":"r2f-29","q":"Quantitative research involves statistics, so according to the file it is:","options":["Extremely accurate","Extremely inaccurate","Never accurate","Only sometimes accurate"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file states quantitative research involves statistics, so it is extremely accurate.","explainWrong":"Explanation from the book: The file states quantitative research involves statistics, so it is extremely accurate.","src":"بحث 2 - Classification of Research"},{"id":"r2f-30","q":"Quantitative research data, according to the file, is quite straightforward, thus:","options":["Less time-consuming","More time-consuming","Always time-consuming","Never straightforward"],"correct":0,"corrects":[0],"explain":"Explanation from the book: The file states quantitative data quite straightforward, thus less time-consuming.","explainWrong":"Explanation from the book: The file states quantitative data quite straightforward, thus less time-consuming.","src":"بحث 2 - Classification of Research"},{"id":"r2f-31","q":"There are broadly two approaches to research: qualitative and quantitative, and they may be combined.","options":["True","False"],"correct":0,"corrects":[0],"explain":"Explanation from the book: True, as stated in the file.","explainWrong":"Explanation from the book: True, as stated in the file.","src":"بحث 2 - Classification of Research"},{"id":"r2f-32","q":"Qualitative research methods originated in the social and behavioral sciences.","options":["True","False"],"correct":0,"corrects":[0],"explain":"Explanation from the book: True, as stated in the file.","explainWrong":"Explanation from the book: True, as stated in the file.","src":"بحث 2 - Classification of Research"},{"id":"r2f-33","q":"Qualitative research is aimed at gaining a deep understanding of a specific organization or event.","options":["True","False"],"correct":0,"corrects":[0],"explain":"Explanation from the book: True, as stated in the file.","explainWrong":"Explanation from the book: True, as stated in the file.","src":"بحث 2 - Classification of Research"},{"id":"r2f-34","q":"Common qualitative methods include focus groups, individual interviews and observations.","options":["True","False"],"correct":0,"corrects":[0],"explain":"Explanation from the book: True, as stated in the file.","explainWrong":"Explanation from the book: True, as stated in the file.","src":"بحث 2 - Classification of Research"},{"id":"r2f-35","q":"Quantitative research collects data from respondents based on numerical figures and analyzes it with mathematical, statistical and computational tools.","options":["True","False"],"correct":0,"corrects":[0],"explain":"Explanation from the book: True, as stated in the file.","explainWrong":"Explanation from the book: True, as stated in the file.","src":"بحث 2 - Classification of Research"},{"id":"r2f-36","q":"Common quantitative methods include survey, correlation, comparative and experimental research.","options":["True","False"],"correct":0,"corrects":[0],"explain":"Explanation from the book: True, as stated in the file.","explainWrong":"Explanation from the book: True, as stated in the file.","src":"بحث 2 - Classification of Research"},{"id":"r2f-37","q":"Quantitative research, being based on numbers, removes the risk of personal biases.","options":["True","False"],"correct":0,"corrects":[0],"explain":"Explanation from the book: True, as stated in the file.","explainWrong":"Explanation from the book: True, as stated in the file.","src":"بحث 2 - Classification of Research"},{"id":"r2f-38","q":"In the comparison table, qualitative researcher is intimately involved and results are subjective, while quantitative researcher is an uninvolved observer and results are objective.","options":["True","False"],"correct":0,"corrects":[0],"explain":"Explanation from the book: True, as stated in the file.","explainWrong":"Explanation from the book: True, as stated in the file.","src":"بحث 2 - Classification of Research"},{"id":"r2f-39","q":"In the internet exercise, Q1 about how many use PubMed is quantitative, using google analytics combined with survey.","options":["True","False"],"correct":0,"corrects":[0],"explain":"Explanation from the book: True, as given in the file's answers.","explainWrong":"Explanation from the book: True, as given in the file's answers.","src":"بحث 2 - Classification of Research"},{"id":"r2f-40","q":"In the internet exercise, Q2 and Q3 about motivation and preferred colors are qualitative, using observation and focus group.","options":["True","False"],"correct":0,"corrects":[0],"explain":"Explanation from the book: True, as given in the file's answers.","explainWrong":"Explanation from the book: True, as given in the file's answers.","src":"بحث 2 - Classification of Research"},{"id":"r2f-41","q":"Qualitative research is only for surface description of a large sample and cannot adjust to the setting.","options":["True","False"],"correct":1,"corrects":[1],"explain":"Explanation from the book: False: the file states qualitative aims at deep understanding of specific organization or event, and is flexible to adjust to setting.","explainWrong":"Explanation from the book: False: the file states qualitative aims at deep understanding of specific organization or event, and is flexible to adjust to setting.","src":"بحث 2 - Classification of Research"},{"id":"r2f-42","q":"Quantitative research is based on thinking and opinions, not on numbers.","options":["True","False"],"correct":1,"corrects":[1],"explain":"Explanation from the book: False: the file states quantitative research is not based on thinking, data is collected and presented in numbers.","explainWrong":"Explanation from the book: False: the file states quantitative research is not based on thinking, data is collected and presented in numbers.","src":"بحث 2 - Classification of Research"}]}]};
+(function(){
+  var btns=document.querySelectorAll("#rounds-filter .lvl");
+  var cards=document.querySelectorAll(".rounds-card");
+  var count=document.getElementById("rounds-count");
+  function apply(g){
+    var shown=0;
+    cards.forEach(function(c){ var s=(g==="all"||c.dataset.group===g); c.style.display=s?"":"none"; if(s) shown++; });
+    if(count) count.textContent="Showing "+shown+" of "+ROUNDS_DATA.total+" cards";
+    btns.forEach(function(b){ b.classList.toggle("on", b.dataset.group===g); });
+  }
+  btns.forEach(function(b){ b.addEventListener("click", function(){ apply(b.dataset.group); }); });
+  apply("all");
+})();
+</script>
+
+<script>
+/* O.Nursing — Research Module 2 scored section (19 questions).
+   Same wording and same keys as the Module 2 PDF (Q1–Q19).
+   IDs are the PDF question numbers. Order: easy → medium → hard. */
+const QUESTIONS = [
+{id:1, level:"easy", type:"mcq", q:"According to the chapter, the broadly two approaches to research are:",
+ options:["a. Qualitative and quantitative research, and they may be combined","b. Only qualitative research","c. Only quantitative research","d. Experimental research only"],
+ correct:0, hint:"The chapter opens the classification with how many approaches — and can they be combined?",
+ explain:"There are <b>broadly two approaches</b>: <b>Qualitative research; Quantitative research</b> — and <b>it may be combined quantitative and qualitative research</b> (Notes §1)."},
+{id:2, level:"easy", type:"mcq", q:"Qualitative research methods originated in:",
+ options:["a. The social and behavioral sciences: sociology, anthropology and psychology","b. Physics only","c. Chemistry only","d. Mathematics only"],
+ correct:0, hint:"The first main feature names three sciences.",
+ explain:"Qualitative research methods <b>originated in the social and behavioral sciences: sociology, anthropology and psychology</b> (Notes §2)."},
+{id:3, level:"easy", type:"mcq", q:"Qualitative research is aimed at gaining:",
+ options:["a. A deep understanding of a specific organization or event, rather than surface description of a large sample of a population","b. Surface description of a large sample only","c. Numerical figures only","d. Statistical results only"],
+ correct:0, hint:"Deep understanding of what — and rather than what?",
+ explain:"Qualitative research is aimed at <b>gaining a deep understanding of a specific organization or event, rather than surface description of a large sample of a population</b> (Notes §2). This is the most repeated swap in the banks: the deep understanding belongs to qualitative, never quantitative."},
+{id:4, level:"easy", type:"mcq", q:"Common qualitative research methods mentioned in the text include:",
+ options:["a. Focus groups (group discussions), individual interviews and observations","b. Survey research and experimental research","c. Correlation research only","d. Record keeping only"],
+ correct:0, hint:"The text list has three methods — the figure adds three more.",
+ explain:"The text lists <b>focus groups (group discussions), individual interviews and observations</b> (Notes §2). Record keeping is in the figure only."},
+{id:7, level:"easy", type:"mcq", q:"Quantitative research refers to:",
+ options:["a. The systematic investigational study, where the researcher collects data from different respondents based on numerical figures, then data is analyzed using mathematical, statistical and computational tools","b. A study based on opinions with no numbers","c. A study with no analysis","d. A study based on interviews only"],
+ correct:0, hint:"Systematic investigation — data from respondents based on what?",
+ explain:"Quantitative Research refers to <b>the systematic investigational study</b>, where the researcher collects data from respondents <b>based on numerical figures</b>, then data is analyzed using <b>mathematical, statistical and computational tools</b> (Notes §3)."},
+{id:8, level:"easy", type:"mcq", q:"Common quantitative research methods include:",
+ options:["a. Survey research, correlation research, comparative research and experimental research","b. Focus groups, individual interviews and observations","c. Case study research and record keeping only","d. Ethnographic research and process of observation only"],
+ correct:0, hint:"Four methods — the same four the figure shows.",
+ explain:"Common Quantitative research methods: <b>Survey research, correlation research, comparative research and experimental research</b> (Notes §3)."},
+{id:15, level:"easy", type:"tf", q:"Quantitative research is aimed at gaining a deep understanding of a specific organization or event, rather than surface description of a large sample of a population.",
+ correct:false, hint:"Deep understanding belongs to which approach?",
+ explain:"FALSE — gaining a deep understanding of a specific organization or event is <b>qualitative</b>, not quantitative (Notes §2). Some banks mark this True for quantitative — the book wins."},
+{id:6, level:"med", type:"mcq", q:"Which of the following is NOT one of the problems with qualitative studies?",
+ options:["a. Generates large amount of data difficult to be analyzed","b. Achieved results have general approximate characters","c. More difficult to code data","d. Requires extensive statistical analysis that becomes difficult to perform"],
+ correct:3, hint:"Three of these are qualitative problems; one is a quantitative disadvantage.",
+ explain:"The problems with qualitative studies are: <b>generates large amount of data difficult to be analyzed; achieved results have general approximate characters; more difficult to code data; not applicable to widely dispersed social setting</b>. Extensive statistical analysis is a <b>disadvantage of quantitative</b> research (Notes §2, §3)."},
+{id:10, level:"med", type:"mcq", q:"Quantitative research removes the risk of personal biases because it is:",
+ options:["a. Based on the thinking","b. Based on the numbers","c. Based on interviews","d. Based on observations"],
+ correct:1, hint:"Advantage 3 names the reason.",
+ explain:"Quantitative research is <b>based on the numbers; thus, it removes the risk of personal biases</b> (Notes §3, advantage 3)."},
+{id:11, level:"med", type:"mcq", q:"Which of the following is NOT one of the advantages of quantitative research?",
+ options:["a. Not based on the thinking","b. Data collected and presented in the numbers","c. Generates large amount of data difficult to be analyzed","d. Less time-consuming"],
+ correct:2, hint:"One of these is a qualitative problem, not a quantitative advantage.",
+ explain:"The advantages are: <b>not based on the thinking; data collected and presented in the numbers; based on the numbers (removes personal biases); involves statistics, extremely accurate; data straightforward, less time-consuming</b>. Generating a large amount of data difficult to analyze is a <b>problem of qualitative</b> studies (Notes §2, §3)."},
+{id:12, level:"med", type:"mcq", q:"A disadvantage of quantitative research is that the survey instruments used are vulnerable to errors like:",
+ options:["a. Mistakes in measurement or sampling techniques","b. Open-ended questions","c. Personal biases of the researcher","d. Small samples"],
+ correct:0, hint:"Disadvantage 1 names two kinds of mistakes.",
+ explain:"The survey instruments are <b>vulnerable to errors like the mistakes in measurement or sampling techniques</b> as the numerical data is involved; if the error occurs, the research will not give the correct results (Notes §3, disadvantage 1)."},
+{id:13, level:"med", type:"mcq", q:"In the comparison table, the method approach of qualitative research is:",
+ options:["a. Measure and test","b. Observe and interpret","c. Statistical data analysis","d. Test hypothesis"],
+ correct:1, hint:"Qualitative observes; quantitative measures.",
+ explain:"In the comparison table, the method/approach of qualitative research is <b>Observe and interpret</b>; quantitative is <b>Measure and test</b> (Notes §4)."},
+{id:14, level:"med", type:"mcq", q:"In the internet research exercise, Q1 “How many are using the PubMed website?” is:",
+ options:["a. Qualitative research; method/tool is observation and focus group","b. Quantitative research; method/tool is google analytics combined with survey for the representative users","c. Quantitative research; method/tool is observation and focus group","d. Qualitative research; method/tool is google analytics combined with survey"],
+ correct:1, hint:"“How many” is counting — which approach counts?",
+ explain:"Q1 is <b>Quantitative research</b>. The method/tool is: <b>google analytics combined with survey for the representative users</b> (Notes §5)."},
+{id:16, level:"med", type:"tf", q:"Quantitative research is not based on the thinking.",
+ correct:true, hint:"Advantage 1 of quantitative research.",
+ explain:"TRUE — <b>Quantitative research is not based on the thinking</b> (Notes §3, advantage 1)."},
+{id:5, level:"hard", type:"mcq", q:"Which of the following appears in the book's figure of qualitative research methods but NOT in the text list of qualitative methods?",
+ options:["a. Focus groups","b. Individual interviews","c. Case Study Research","d. Observations"],
+ correct:2, hint:"The figure has six methods; the text has three. Which one is figure-only?",
+ explain:"The text lists <b>focus groups, individual interviews and observations</b>. The figure adds <b>One-on-One Interview, Case Study Research, Record Keeping, Process of Observation and Ethnographic Research</b> — so <b>Case Study Research</b> is figure-only (Notes §2, Figure 2)."},
+{id:9, level:"hard", type:"mcq", q:"In the book's figure of the types of quantitative research, the comparative type is worded as:",
+ options:["a. Comparative research","b. Causal-Comparative Research","c. Correlation research","d. Survey research"],
+ correct:1, hint:"The text says “comparative research” — the figure says it differently.",
+ explain:"The text says <b>comparative research</b>; the book's figure words it <b>Causal-Comparative Research</b>. Both wordings are kept (Notes §3, Figure 3)."},
+{id:17, level:"hard", type:"tf", q:"The data in the Qualitative research is collected and presented in the numbers.",
+ correct:false, hint:"Data in numbers belongs to which approach?",
+ explain:"FALSE — data collected and presented in the numbers is <b>quantitative</b>. Qualitative data analysis is <b>non-statistical</b> (Notes §3, §4)."},
+{id:18, level:"hard", type:"tf", q:"A structured questionnaire has an open-ended question.",
+ correct:false, hint:"Disadvantage 3 — what kind of questions does the structured questionnaire have?",
+ explain:"FALSE — a structured questionnaire has <b>close-ended questions</b>; respondents have limited options, so only limited outcomes can be derived (Notes §3, disadvantage 3)."},
+{id:19, level:"hard", type:"tf", q:"Qualitative research does not test hypothesis.",
+ correct:true, hint:"The comparison table: which approach tests a hypothesis?",
+ explain:"TRUE — in the comparison table, the common purpose of qualitative research is to <b>discover ideas or understand human behavior</b>, while <b>test hypothesis or specific research question</b> is the common purpose of quantitative research (Notes §4)."}
+];
+</script>
+
+<script>
+/* ---- Server timer + Sheet (PLACEHOLDER — to be created) ----
+   TIMER_WEB_APP_URL: Apps Script web-app URL for the Research Module 2 timer.
+   Currently empty: no Apps Script project and no response Sheet exist yet for
+   this module, so NO Sheet ID is invented here. Until it is set, attempts are
+   recorded locally only (localStorage) and the results card says so plainly.
+   Expected server contract (same as the maternity timer v2): POST
+   {action:'start'|'progress'|'submit', name, courseNumber, mode, durationMin,
+   startedAt, answers, score, total} -> {ok, ...}. First start wins server-side. */
+const TIMER_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbzgK5hVeAu6dJLx6OD8a5QTBcG1D4Sw7QqWf3EaH62Yzb8jdnNGvEFn7z-DF7aEz9_Rsg/exec";
+const TOTAL = 19;
+const LVL = {easy:"Easy", med:"Medium", hard:"Hard"};
+const LVLCLS = {easy:"easy", med:"med", hard:"hard"};
+const KEY = "onursing_res_m2_timed_v2";
+let selectedLvl = "all";
+let mode = "timed";
+let durationMin = 30;
+let queue = [], idx = 0, score = 0, answered = 0, results = [];
+let locked = false;
+let session = null; /* {name, courseNumber, mode, durationMin, startedAt} */
+let timerInt = null, deadlineMs = null, timeUp = false;
+
+function $(id){ return document.getElementById(id); }
+function loadProg(){ try{ return JSON.parse(localStorage.getItem(KEY)) || {}; }catch(e){ return {}; } }
+function saveProg(p){ try{ localStorage.setItem(KEY, JSON.stringify(p)); }catch(e){} }
+function fmtDur(m){ return m >= 60 ? (m % 60 ? (Math.floor(m/60) + " h " + (m % 60) + " min") : (m/60) + " h") : m + " min"; }
+function fmtClock(ms){
+  if(ms < 0) ms = 0;
+  const s = Math.floor(ms/1000);
+  const h = Math.floor(s/3600), m = Math.floor((s%3600)/60), ss = s%60;
+  return (h? h+":" : "") + String(m).padStart(2,"0") + ":" + String(ss).padStart(2,"0");
+}
+function postJSON(payload){
+  if(!TIMER_WEB_APP_URL) return Promise.resolve({ok:false, local:true});
+  try{
+    return fetch(TIMER_WEB_APP_URL, {method:"POST", headers:{"Content-Type":"text/plain"}, body:JSON.stringify(payload)})
+      .then(r => r.json()).catch(() => ({ok:false}));
+  }catch(e){ return Promise.resolve({ok:false}); }
+}
+function refreshHome(){
+  const p = loadProg();
+  const done = p.done || {}, correct = p.correct || {};
+  const n = Object.keys(done).length;
+  const c = Object.keys(correct).length;
+  $("home-stats").textContent = (n ? ("Your progress: answered " + n + " of 19 — correct: " + c + (p.best!=null ? (" • Best score: " + p.best + "%") : "")) : "Start with Easy and work up — every question has a hint and an explanation.") + " • Google Forms Rounds: 42 flashcards.";
+  $("btn-resume").classList.toggle("hidden", !n || n>=19);
+}
+document.querySelectorAll("#levels .lvl").forEach(b=>{
+  b.addEventListener("click", ()=>{
+    document.querySelectorAll("#levels .lvl").forEach(x=>x.classList.remove("on"));
+    b.classList.add("on"); selectedLvl = b.dataset.lvl;
+  });
+});
+document.querySelectorAll(".mode-btn").forEach(b=>{
+  b.addEventListener("click", ()=>{
+    document.querySelectorAll(".mode-btn").forEach(x=>x.classList.remove("on"));
+    b.classList.add("on"); mode = b.dataset.mode;
+    $("dur-block").style.display = mode === "timed" ? "" : "none";
+  });
+});
+$("dur-slider").addEventListener("input", ()=>{
+  durationMin = parseInt($("dur-slider").value, 10);
+  $("dur-val").textContent = fmtDur(durationMin);
+  $("dur-custom").value = "";
+});
+$("dur-custom").addEventListener("input", ()=>{
+  const v = parseInt($("dur-custom").value, 10);
+  if(v >= 5 && v <= 300){ durationMin = v; $("dur-val").textContent = fmtDur(v) + " (custom)"; }
+});
+$("btn-start").addEventListener("click", ()=>startQuiz(false));
+$("btn-resume").addEventListener("click", ()=>startQuiz(true));
+
+function readName(){ return $("reg-name").value.trim(); }
+function readCourseNumber(){ return $("reg-num").value.trim(); }
+
+function buildQueue(resume){
+  let pool = QUESTIONS.filter(q => selectedLvl==="all" || q.level===selectedLvl);
+  if(resume){
+    const p = loadProg(); const done = p.done || {};
+    pool = pool.filter(q => !done[q.id]);
+    if(!pool.length){ pool = QUESTIONS.filter(q => selectedLvl==="all" || q.level===selectedLvl); }
+  }
+  return pool.slice();
+}
+function startQuiz(resume){
+  const name = readName(), courseNumber = readCourseNumber();
+  if(!name || !courseNumber){
+    $("reg-err").textContent = "Please enter your name and course number first — both are required.";
+    if(!name) $("reg-name").focus(); else $("reg-num").focus();
+    return;
+  }
+  $("reg-err").textContent = "";
+  queue = buildQueue(resume); idx = 0; score = 0; answered = 0; results = []; timeUp = false;
+  session = {name:name, courseNumber:courseNumber, mode:mode, durationMin:mode==="timed" ? durationMin : 0, startedAt:new Date().toISOString()};
+  $("home").classList.add("hidden"); $("results").classList.add("hidden"); $("quiz").classList.remove("hidden");
+  postJSON({action:"start", name:name, courseNumber:courseNumber, mode:session.mode, durationMin:session.durationMin});
+  if(session.mode === "timed"){
+    deadlineMs = Date.now() + session.durationMin*60000;
+    $("q-timer").textContent = "⏱ " + fmtClock(deadlineMs - Date.now());
+    clearInterval(timerInt);
+    timerInt = setInterval(()=>{
+      const rem = deadlineMs - Date.now();
+      $("q-timer").textContent = "⏱ " + fmtClock(rem);
+      $("q-timer").classList.toggle("low", rem < 5*60000);
+      if(rem <= 0){ clearInterval(timerInt); timeUp = true; showResults(true); }
+    }, 1000);
+  } else {
+    $("q-timer").textContent = "⏱ Untimed";
+  }
+  renderQ();
+}
+function cur(){ return queue[idx]; }
+function renderQ(){
+  const q = cur(); locked = false;
+  $("prog-fill").style.width = (idx/queue.length*100) + "%";
+  $("q-count").textContent = "Question " + (idx+1) + " of " + queue.length + "  •  Q" + q.id;
+  $("q-badge").innerHTML = '<span class="badge '+LVLCLS[q.level]+'">'+LVL[q.level]+'</span>';
+  $("q-score").textContent = "Correct: " + score + " / " + answered;
+  $("q-stem").textContent = q.q;
+  $("q-hint").classList.remove("show"); $("q-hint").textContent = q.hint || "";
+  $("btn-hint").style.display = q.hint ? "" : "none";
+  const ex = $("q-explain"); ex.classList.remove("show","ok","no"); ex.innerHTML = "";
+  $("btn-next").classList.add("hidden"); $("btn-finish").classList.add("hidden");
+  const body = $("q-body"); body.innerHTML = "";
+  if(q.type === "mcq"){
+    const box = document.createElement("div"); box.className = "opts";
+    q.options.forEach((op,i)=>{
+      const b = document.createElement("button"); b.className = "opt"; b.textContent = op;
+      b.addEventListener("click", ()=>answerMcq(i, b)); box.appendChild(b);
+    });
+    body.appendChild(box);
+  } else if(q.type === "tf"){
+    const box = document.createElement("div"); box.className = "tf";
+    [["True", true], ["False", false]].forEach(([label, val])=>{
+      const b = document.createElement("button"); b.className = "opt"; b.textContent = label;
+      b.addEventListener("click", ()=>answerTf(val, b)); box.appendChild(b);
+    });
+    body.appendChild(box);
+  }
+}
+$("btn-hint").addEventListener("click", ()=>{ $("q-hint").classList.toggle("show"); });
+function markProgress(id, ok){
+  const p = loadProg(); p.done = p.done || {}; p.correct = p.correct || {};
+  p.done[id] = true; if(ok) p.correct[id] = true; saveProg(p);
+}
+function finishAnswer(ok){
+  answered++; if(ok) score++;
+  markProgress(cur().id, ok);
+  results.push({id:cur().id, ok:ok});
+  $("q-score").textContent = "Correct: " + score + " / " + answered;
+  showNav();
+}
+function showNav(){
+  if(idx < queue.length-1){ $("btn-next").classList.remove("hidden"); }
+  else { $("btn-finish").classList.remove("hidden"); }
+}
+function answerMcq(i, btn){
+  if(locked || timeUp) return; locked = true;
+  const q = cur(); const ok = (i === q.correct);
+  document.querySelectorAll("#q-body .opt").forEach((el, j)=>{
+    el.disabled = true;
+    if(j === q.correct) el.classList.add("correct");
+    if(j === i && !ok) el.classList.add("wrong");
+  });
+  const ex = $("q-explain");
+  ex.innerHTML = (ok ? "<b>✓ Correct.</b> " : "<b>✗ Wrong.</b> Correct answer: <b>" + q.options[q.correct] + "</b><br>") + q.explain;
+  ex.classList.add("show", ok ? "ok" : "no");
+  finishAnswer(ok);
+}
+function answerTf(val, btn){
+  if(locked || timeUp) return; locked = true;
+  const q = cur(); const ok = (val === q.correct);
+  document.querySelectorAll("#q-body .opt").forEach(el=>{
+    el.disabled = true;
+    const v = el.textContent === "True";
+    if(v === q.correct) el.classList.add("correct");
+    if(el === btn && !ok) el.classList.add("wrong");
+  });
+  const ex = $("q-explain");
+  ex.innerHTML = (ok ? "<b>✓ Correct.</b> " : "<b>✗ Wrong.</b> Correct answer: <b>" + (q.correct ? "True" : "False") + "</b><br>") + q.explain;
+  ex.classList.add("show", ok ? "ok" : "no");
+  finishAnswer(ok);
+}
+$("btn-next").addEventListener("click", ()=>{ idx++; renderQ(); });
+$("btn-finish").addEventListener("click", ()=>showResults(false));
+function showResults(timedOut){
+  clearInterval(timerInt);
+  $("quiz").classList.add("hidden"); $("results").classList.remove("hidden");
+  const total = results.length || 1;
+  const pct = Math.round(score/total*100);
+  $("res-pct").textContent = pct + "%";
+  const ring = $("ring-fg");
+  ring.style.strokeDashoffset = 408 - (408*pct/100);
+  const p = loadProg(); if(p.best==null || pct > p.best){ p.best = pct; saveProg(p); }
+  let msg = pct>=90 ? "Excellent! This module is yours." : pct>=70 ? "Very good — review the mistakes and you will be excellent." : pct>=50 ? "A good start — review the explanations and try again." : "Needs review — go back to the notes and try again.";
+  $("res-line").innerHTML = "You answered <b>" + score + "</b> of <b>" + total + "</b> correctly<br>" + msg + (timedOut ? "<br><b>Time is up — the attempt was submitted automatically.</b>" : "");
+  const elapsed = session ? Math.round((Date.now() - new Date(session.startedAt).getTime())/1000) : 0;
+  const serverNote = TIMER_WEB_APP_URL ? "Attempt sent to the server Sheet." : "Attempt saved on this device only — server Sheet not connected yet.";
+  $("res-meta").textContent = (session ? (session.name + " • Course no. " + session.courseNumber + " • " + (session.mode === "timed" ? "Timed " + fmtDur(session.durationMin) : "Untimed") + " • " + elapsed + " sec") : "") + " — " + serverNote;
+  if(session){
+    postJSON({action:"submit", name:session.name, courseNumber:session.courseNumber, startedAt:session.startedAt, mode:session.mode, durationMin:session.durationMin, score:score, total:total, status:timedOut ? "late/time-up" : "done", answers:results});
+  }
+  let rows = "<tr><th>Level</th><th>Correct</th><th>Of</th></tr>";
+  const agg = {easy:{t:0,c:0}, med:{t:0,c:0}, hard:{t:0,c:0}};
+  results.forEach(r=>{ const q = QUESTIONS.find(x=>x.id===r.id); if(!q) return; agg[q.level].t++; if(r.ok) agg[q.level].c++; });
+  ["easy","med","hard"].forEach(l=>{ if(agg[l].t) rows += "<tr><td>"+LVL[l]+"</td><td>"+agg[l].c+"</td><td>"+agg[l].t+"</td></tr>"; });
+  $("res-table").innerHTML = rows;
+}
+$("btn-retry").addEventListener("click", ()=>startQuiz(false));
+$("btn-home").addEventListener("click", ()=>{
+  $("results").classList.add("hidden"); $("home").classList.remove("hidden"); refreshHome();
+});
+/* Flashcard + Special reveal toggles */
+document.querySelectorAll(".flash .fbtn").forEach(b=>{
+  b.dataset.label = b.textContent;
+  b.addEventListener("click", ()=>{
+    const rev = b.parentElement.querySelector(".frev");
+    rev.classList.toggle("show");
+    b.textContent = rev.classList.contains("show") ? "Hide" : b.dataset.label;
+  });
+});
+refreshHome();
+</script>
+
+<script>
+/* O.Nursing — QR-only protection: block copying, right-click, printing.
+   Attached at top level (not inside the Start handler). */
+document.addEventListener("contextmenu", function(e){ e.preventDefault(); });
+document.addEventListener("copy", function(e){ e.preventDefault(); });
+document.addEventListener("cut", function(e){ e.preventDefault(); });
+document.addEventListener("dragstart", function(e){ e.preventDefault(); });
+document.addEventListener("keydown", function(e){
+  if((e.ctrlKey || e.metaKey) && ["c","x","u","s","p","a"].indexOf(e.key.toLowerCase()) !== -1){ e.preventDefault(); }
+});
+</script>
+</body>
+</html>
